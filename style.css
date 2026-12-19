@@ -37,11 +37,6 @@ h3 {
     line-height: 1.4;
 }
 
-h4 {
-    text-transform: lowercase;
-    text-align: center;
-}
-
 h5 {
     text-align: center;
     margin: 18px 0 25px;
@@ -127,7 +122,7 @@ figcaption {
 }
 
 /* I really wanted to figure out how to edit the chart to go to the side.
-After doing some research, this is what was reccomended (other mods to follow ) */
+After doing some research, this is what was reccomended (I did later consult a chat bot to figure out how to actually make this work, but I wanted to keep all my attempts reccorded so long as it didnt affect the way it looked) */
 
 .chart-story {
     width: 100%;
