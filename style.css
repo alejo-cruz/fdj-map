@@ -1,0 +1,146 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: Georgia, serif;
+}
+
+/* This will be for the main article text plus figures */
+
+.text {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 20px 40px;
+    box-sizing: border-box;
+}
+
+/* This will control headlines and subheadlines */
+
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 20px auto 18px;
+    line-height: 1.15;
+    max-width: 850px;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+}
+
+h3 {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.4;
+}
+
+h4 {
+    text-transform: lowercase;
+    text-align: center;
+}
+
+h5 {
+    text-align: center;
+    margin: 18px 0 25px;
+}
+
+h6 {
+    color: grey;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* This is for my body text */
+
+.body {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 0 5px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.55;
+}
+
+/* This is for the feature image */
+
+figure {
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-wdith: 750px;
+    height: auto;
+    margin: 0 auto;
+}
+
+figcaption {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+/* This is where I'll put all my datawrapper information so I can play around with it on the site */
+
+
+.chart-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.chart {
+   flex:1;
+   min-width: 0;
+}
+
+.chart iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+}
+
+/* This will be for the little methodology box I wanted to add in at the bottom. Inspired by PEW Research Center */
+
+.method {
+    max-width: 650px;
+    margin: 40px auto 20px;
+    border: 1px solid #999;
+    background-color: #F8F9FA;
+    padding: 18px 20px;
+    border-radius: 2px;
+}
+
+.method p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+/* I really wanted to figure out how to edit the chart to go to the side.
+After doing some research, this is what was reccomended (other mods to follow ) */
+
+.chart-story {
+    width: 100%;
+    margin: 35px auto;
+}
+
+
+/*********************************************************************
+ MOBILE !! This will shift the charts to be stacked instead of side by side
+*********************************************************************/
+
+@media (max-width: 700px) {
+
+    .chart-containter {
+        flex-direction: column;
+    }

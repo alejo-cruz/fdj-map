@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+	<title>DHS Homeless Encounters Analysis</title>
+	
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="text">
+
+<!-- Insert intro here  -->
+
+<h1>Unhoused People Are Staying in Manhattan, But There Aren't Enough Shelters For Them</h1>
+
+<h3>Recent data reveals Lower Manhattan as a hotbed for encountering homeless encampments, after a record high population estimate. Complaints over unsheltered people in the borough are higher than the rest of New York City. And there aren't enough shelters to keep people off the streets.</h3>
+
+	<!-- Add image here. Don't forget the byline and date. -->
+
+</figure>
+
+<img src="images/unhousedwalk.jpeg" alt="An unhoused man walking by an old mirror on the side of the road in Sunset Park.">
+
+<figcaption>An unhoused man walking by an abandoned mirror on the side of the road in Sunset Park, Brooklyn. (Photo/Alejo Cruz)</figcaption>
+
+<h5>BY ALEJO CRUZ | Dec. 18, 2026</h5>
+
+<div class ="body">
+	<p>
+		Earlier this month, the Department of Homeless Services (DHS) announced a plan to <a href="https://www.nyc.gov/assets/dhs/downloads/pdf/press-releases/DHS-to-Open-12-Shelters-Across-NYC-2026.pdf">open 12 new homeless shelters across the five boroughs</a>. Of these 12 proposed shelters, four of them will be built in Manhattan — the borough that consistently has the most unsheltered people. These shelters are still in the early stages of development, but a 311 complaints about unhoused people can give us a window into where these shelters are needed the most.
+	</p>
+</div>
+
+<!-- Add maps from data wrapper here. have it to the side on desktop. -->
+
+
+<div class="chart-container">
+
+	<div class="chart">
+		<iframe 
+		title="Homeless Encampments in NYC" 
+		aria-label="Choropleth map" 
+		id="datawrapper-chart-GnpoW" 
+		src="https://datawrapper.dwcdn.net/GnpoW/1/" 
+		scrolling="no" 
+		frameborder="0" 
+		style="width: 100%; min-width: 0 !important; border: none;" 
+		height="746" 
+		data-external="1">
+		</iframe>
+	</div>
+
+	<div class="chart">
+		<iframe 
+		title="Homeless Shelters Across New York City" 
+		aria-label="Choropleth map" 
+		id="datawrapper-chart-wOshS" 
+		src="https://datawrapper.dwcdn.net/wOshS/1/" 
+		scrolling="no" 
+		frameborder="0" 
+		style="width: 100%; min-width: 0 !important; border: none;" 
+		height="729" 
+		data-external="1">
+		</iframe>
+	</div>
+
+</div>
+
+<script type="text/javascript">
+(function(){
+	window.addEventListener("message", function(e){
+		if(e.data["datawrapper-height"] !== undefined){
+			var iframes = document.querySelectorAll("iframe");
+			for(var n in e.data["datawrapper-height"]){
+				for(var i = 0; i < iframes.length; i++){
+					if(iframes[i].contentWindow === e.source){
+						iframes[i].style.height = e.data["datawrapper-height"][n] + "px";}}}}});})();
+</script>
+
+
+<div class="body">
+	<p>As of December 1st, Lower Manhattan has had the most 311 service requests for homeless encampments in all of New York City. The map above reflects individual reports of encampments across the city that led to an encounter between the Department of Homeless Services (DHS) and an unhoused person. These verified encounters often lead to the DHS outreach team directing the person to a shelter, but there aren’t enough shelters in Manhattan to meet the demand.</p>
+
+</div>
+
+<div class="body">
+    <p>The highest density of complaints this year were in the Lowest East Side --- a neighborhood with only 9 homeless shelters. The highest concentration of homeless shelters can be found across Southeast Queens, East Brooklyn, The Bronx, and Astoria Queens. These community alos have relatively low homeless encampment complaints.</p>
+    <p>The need for shelters in New York City has reached new heights. In the Coalition for the Homeless’s <a href="https://www.coalitionforthehomeless.org/state-of-the-homeless-2026/">2026 State of the Homeless report</a>, a total of 194, 531 people cycled through the shelter system last year making it the highest rate in history.</p>
+	<p>“The city, right now, does not have nearly enough shelter beds to get in compliance with the law,” said David Giffen, executive director of the Coalition for the Homeless, to <a href="https://www.thecityreporter.nyc/2026/06/22/greenwood-sunset-park-homeless-shelter-lawsuit/">The City Reporter</a> back in June.</p>
+	<p>This evaluation is supported by the city’s own 2026 “point-int-time” survey of unsheltered people. According to the  <a href="https://www.nyc.gov/assets/dhs/downloads/pdf/hope/hope-2026-results.pdf">Homeless Outreach Population Estimate (HOPE)</a>, the number of unsheltered people in Manhattan nearly doubled over the span of one year — the highest jump of any borough. In Manhattan, the unsheltered population went from 1,143 in 2025 to 2,104 in 2026.</p>
+	<p>According to the NYC Department of Social Services, the postponement of this year’s point-in-time count contributed to the jump. Typically, half of the unsheltered population will be underground during the cold months. Warmer weather has revealed an estimate to how many unsheltered people can be found on Manhattan’s surface.</p>
+	<p>It shouldn’t be assumed that 311 request data is an accurate reflection of where the most homeless encampments are in New York City. However, given the mere density of complaints in Manhattan and the high unsheltered count in the borough, the trend points to a need for more shelters in the area.</p>
+    </div>
+
+<!-- METHODOLOGY SECTION -->
+
+<div class="method">
+	<details>
+		<summary>Methodology</summary>
+			<p>This analysis was conducted from data from NYC Open Data. The encampment map was created using data from the Office of Technology and Innovation of 311 service requests from 2020 to 12/01/26. The data was cleaned to only include encampment complaints from 01/01/26 to 12/01/26. Service requests that did not result in an encounter with the DHS outreach team was not included in the visualization.
+			</p>
+			<p>The map of shelters across New York City was created using data from the Department of Homeless Services. The original dataset included all boroughs, but lacked a shelter total. The map was created using the count of shelters in each community district as of November 2026.
+			</p>
+	</details>
+</div>
+
+<h6>&lt;Made for FDJ at CUNY&gt;</h6>
+
+</body>
